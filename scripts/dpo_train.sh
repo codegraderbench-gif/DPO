@@ -10,7 +10,7 @@ START_READABLE=$(date "+%Y-%m-%d %H:%M:%S")
 echo "Start Time: $START_READABLE"
 echo ""
 
-CUDA_VISIBLE_DEVICES="2" python3 lora_clean.py \
+CUDA_VISIBLE_DEVICES="2" python3 dpo_clean.py \
     --output_dir adapter/output/path \
     --train_dataset_path train/dataset/path \
     --eval_dataset_path eval/dataset/path

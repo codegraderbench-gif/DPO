@@ -3,5 +3,5 @@ python3 lora_utils.py \
     --system_prompt_path "path/to/sysprompt" \
     --train_dataset_path "output/path/to/traindataset" \
     --test_dataset_path "output/path/to/evaldataset" \
-    --lora 1 \
+    --lora 0 \
     --verbose 0
